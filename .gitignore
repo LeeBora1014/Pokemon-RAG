@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.json
+chroma_db/
+pokeapi_cache/
+* skeleton*
+*skeleton*.py
+.streamlit/

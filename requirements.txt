@@ -1,0 +1,10 @@
+chromadb
+langchain-chroma
+langchain-openai
+langchain-core
+langgraph
+python-dotenv
+requests
+beautifulsoup4
+mwparserfromhell
+streamlit
